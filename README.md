@@ -74,8 +74,7 @@ Exemplos concretos:
 
 ## Problemas comuns
 - **`php` não é reconhecido:** o PHP não está instalado ou não está no `PATH`. O Composer depende de uma instalação de PHP; instale/configure o PHP 8.2+ e abra um novo terminal.
-- **Erro de extensão SQLite ou `could not find driver`:** habilite a extensão SQLite/PDO SQLite na instalação do PHP usada no terminal.
+- **Erro de extensão MySQL ou `could not find driver`:** habilite a extensão MySQL/PDO MySQL na instalação do PHP usada no terminal.
 - **Erro de `APP_KEY`:** confirme que `.env` existe e execute `php artisan key:generate`.
-- **Erro ao abrir o banco:** confira se `database/database.sqlite` foi criado, se `DB_CONNECTION=sqlite` está definido e se o processo PHP tem permissão para gravar no arquivo e na pasta `database/`.
 - **Mudanças no `.env` não aparecem:** execute `php artisan config:clear`.
 - **Dependências incompatíveis:** confira `php -v` e use PHP 8.2 ou superior, conforme `composer.json`.
